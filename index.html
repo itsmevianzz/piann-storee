@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piann Store — Top Up Game, Pulsa, Paket Data, PLN & PPOB Termurah</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 glass-card border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <!-- Logo SVG Geometris Tas Belanja 'P' (Sesuai Referensi) -->
+        <div class="w-10 h-10 flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-105">
+          <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-[0_0_12px_rgba(56,189,248,0.4)]" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="piannBagGrad1" x1="20" y1="20" x2="100" y2="105" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#3B82F6"/>
+                <stop offset="50%" stop-color="#0EA5E9"/>
+                <stop offset="100%" stop-color="#38BDF8"/>
+              </linearGradient>
+              <linearGradient id="piannBagGrad2" x1="85" y1="35" x2="25" y2="95" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8"/>
+                <stop offset="100%" stop-color="#1D4ED8"/>
+              </linearGradient>
+              <linearGradient id="piannHandleGrad" x1="42" y1="12" x2="78" y2="38" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#2563EB"/>
+                <stop offset="50%" stop-color="#38BDF8"/>
+                <stop offset="100%" stop-color="#0284C7"/>
+              </linearGradient>
+            </defs>
+            <!-- Pegangan Tas -->
+            <path d="M44 36V27C44 18.1634 51.1634 11 60 11C68.8366 11 76 18.1634 76 27V36" stroke="url(#piannHandleGrad)" stroke-width="6.5" stroke-linecap="round"/>
+            <!-- Badan Tas Kiri & Potongan Siluet 'P' -->
+            <path d="M31 36H89L97 104H40L64 81C75 76 80 66 78 56C76 46 67 42 54 42H37L23 104L31 36Z" fill="url(#piannBagGrad1)"/>
+            <!-- Bagian Dalam Huruf 'P' (Faset Geometris) -->
+            <path d="M41 48H55C63 48 68 52 68 58C68 64 62 68 53 68H47L36 86L41 48Z" fill="url(#piannBagGrad2)"/>
+            <!-- Sorotan Faset Geometris Kanan -->
+            <path d="M89 36L97 104L74 84C82 75 85 62 81 50L89 36Z" fill="#38BDF8" fill-opacity="0.35"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="text-xl font-extrabold tracking-tight leading-none">
+            <span class="text-white">Piann</span> <span class="text-sky-400">Store</span>
+          </span>
+          <span class="text-[10px] text-slate-400 font-medium tracking-wider uppercase mt-0.5">Digital Top Up & PPOB</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#order-section" class="hover:text-sky-400 transition">Layanan</a>
+        <a href="#promo" class="hover:text-sky-400 transition">Flash Sale</a>
+        <a href="#cek-transaksi" class="hover:text-sky-400 transition">Cek Transaksi</a>
+        <a href="#faq" class="hover:text-sky-400 transition">Bantuan</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button onclick="openTrackModal()" class="px-3.5 py-2 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-200 text-xs sm:text-sm font-semibold border border-slate-700 transition flex items-center gap-1.5">
+          <span>🔍</span> <span class="hidden sm:inline">Cek Order</span>
+        </button>
+        <a href="#order-section" class="px-4 py-2 rounded-xl btn-primary text-white text-xs sm:text-sm font-bold transition">
+          Top Up Sekarang
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-10 pb-12 sm:pt-16 sm:pb-16">
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[620px] h-[320px] bg-sky-500/15 blur-[120px] rounded-full pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center max-w-3xl mx-auto">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-xs font-semibold mb-5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+          Sistem Otomatis 24 Jam • Proses Kilat 1–3 Detik
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          Top Up Game, Pulsa, Kuota & Bayar Tagihan di <span class="gradient-text">Piann Store</span>
+        </h1>
+        <p class="mt-4 text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+          Solusi kebutuhan digital terpercaya. Harga bersahabat, transaksi aman tanpa ribet, dukungan lengkap untuk Mobile Legends, Free Fire, Token PLN, E-Wallet, hingga tagihan bulanan.
+        </p>
+
+        <!-- Trust Badges -->
+        <div class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl mx-auto text-left">
+          <div class="glass-card rounded-xl p-3 flex items-center gap-2.5">
+            <span class="text-xl">⚡</span>
+            <div>
+              <p class="text-xs font-bold text-white">Proses Instan</p>
+              <p class="text-[11px] text-slate-400">Hitungan detik</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-xl p-3 flex items-center gap-2.5">
+            <span class="text-xl">🛡️</span>
+            <div>
+              <p class="text-xs font-bold text-white">100% Legal</p>
+              <p class="text-[11px] text-slate-400">Aman & Bergaransi</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-xl p-3 flex items-center gap-2.5">
+            <span class="text-xl">💳</span>
+            <div>
+              <p class="text-xs font-bold text-white">QRIS & E-Wallet</p>
+              <p class="text-[11px] text-slate-400">Semua pembayaran</p>
+            </div>
+          </div>
+          <div class="glass-card rounded-xl p-3 flex items-center gap-2.5">
+            <span class="text-xl">💬</span>
+            <div>
+              <p class="text-xs font-bold text-white">CS Fast Respon</p>
+              <p class="text-[11px] text-slate-400">Langsung via WA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flash Sale Banner -->
+  <section id="promo" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
+    <div class="rounded-2xl bg-gradient-to-r from-[#0F2447] via-[#132F5E] to-[#0E2242] border border-sky-500/30 p-5 sm:p-6 flex flex-col md:flex-row items-center justify-between gap-4 shadow-lg">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-2xl shrink-0">
+          🔥
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-xs font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-amber-500 text-slate-950">Flash Sale Hari Ini</span>
+            <span id="countdown" class="text-xs font-mono font-bold text-amber-300">07 Hari 24:00:00</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-white mt-1">Gunakan Kode Promo <span class="text-sky-400 underline decoration-dashed">MAKINHEMAT</span> Diskon Rp 5.000!</h2>
+          <p class="text-xs text-slate-300">Berlaku untuk semua transaksi minimal Rp 25.000.</p>
+        </div>
+      </div>
+      <button onclick="applyPromoQuick()" class="w-full md:w-auto px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition shrink-0 shadow-md shadow-sky-500/20">
+        Pakai Kode Promo
+      </button>
+    </div>
+  </section>
+
+  <!-- Main Order Interface -->
+  <main id="order-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+    <!-- Category Tabs -->
+    <div class="flex overflow-x-auto no-scrollbar gap-2.5 pb-4 mb-6">
+      <button onclick="switchCategory('game')" id="tab-game" class="cat-tab active px-5 py-3 rounded-xl font-bold text-sm flex items-center gap-2 shrink-0 border border-slate-700 bg-slate-800/70 text-slate-300 transition">
+        <span>🎮</span> Top Up Game
+      </button>
+      <button onclick="switchCategory('pulsa')" id="tab-pulsa" class="cat-tab px-5 py-3 rounded-xl font-bold text-sm flex items-center gap-2 shrink-0 border border-slate-700 bg-slate-800/70 text-slate-300 transition">
+        <span>📱</span> Pulsa & Paket Data
+      </button>
+      <button onclick="switchCategory('pln')" id="tab-pln" class="cat-tab px-5 py-3 rounded-xl font-bold text-sm flex items-center gap-2 shrink-0 border border-slate-700 bg-slate-800/70 text-slate-300 transition">
+        <span>⚡</span> Token & Tagihan PLN
+      </button>
+      <button onclick="switchCategory('ewallet')" id="tab-ewallet" class="cat-tab px-5 py-3 rounded-xl font-bold text-sm flex items-center gap-2 shrink-0 border border-slate-700 bg-slate-800/70 text-slate-300 transition">
+        <span>👛</span> Top Up E-Wallet
+      </button>
+      <button onclick="switchCategory('tagihan')" id="tab-tagihan" class="cat-tab px-5 py-3 rounded-xl font-bold text-sm flex items-center gap-2 shrink-0 border border-slate-700 bg-slate-800/70 text-slate-300 transition">
+        <span>🧾</span> Bayar Tagihan (PPOB)
+      </button>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+      <!-- Left Column: Product Selection & Form (8 cols) -->
+      <div class="lg:col-span-8 space-y-6">
+
+        <!-- Step 1: Pilih Layanan / Produk -->
+        <div class="glass-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-blue-600 to-sky-400 text-white font-extrabold text-sm flex items-center justify-center shadow">1</span>
+            <h3 class="text-base sm:text-lg font-bold text-white" id="step1-title">Pilih Game Favorit</h3>
+          </div>
+          <div id="provider-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Step 2: Masukkan Data Tujuan -->
+        <div class="glass-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-blue-600 to-sky-400 text-white font-extrabold text-sm flex items-center justify-center shadow">2</span>
+              <h3 class="text-base sm:text-lg font-bold text-white" id="step2-title">Masukkan Data Akun</h3>
+            </div>
+            <span id="detected-badge" class="hidden text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+              Terdeteksi: Telkomsel
+            </span>
+          </div>
+
+          <div id="target-inputs" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Rendered dynamically by JS -->
+          </div>
+          <p id="target-hint" class="mt-2.5 text-xs text-slate-400">
+            *Pastikan ID dan Server sudah sesuai agar proses top up tidak terkendala.
+          </p>
+        </div>
+
+        <!-- Step 3: Pilih Nominal / Paket -->
+        <div class="glass-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-4">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-blue-600 to-sky-400 text-white font-extrabold text-sm flex items-center justify-center shadow">3</span>
+              <h3 class="text-base sm:text-lg font-bold text-white" id="step3-title">Pilih Nominal Top Up</h3>
+            </div>
+            <span class="text-xs text-slate-400" id="selected-provider-label">Mobile Legends</span>
+          </div>
+
+          <div id="nominal-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Step 4: Pilih Metode Pembayaran -->
+        <div class="glass-card rounded-2xl p-5 sm:p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-blue-600 to-sky-400 text-white font-extrabold text-sm flex items-center justify-center shadow">4</span>
+            <h3 class="text-base sm:text-lg font-bold text-white">Pilih Metode Pembayaran</h3>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="payment-grid">
+            <div onclick="selectPayment('QRIS (Semua E-Wallet & M-Banking)', 0, this)" class="payment-item item-card selected rounded-xl p-3.5 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">📲</span>
+                <div>
+                  <p class="text-sm font-bold text-white">QRIS</p>
+                  <p class="text-[11px] text-slate-400">All Payment</p>
+                </div>
+              </div>
+              <span class="text-xs font-bold text-emerald-400">Gratis Admin</span>
+            </div>
+
+            <div onclick="selectPayment('Transfer Bank (BCA / BRI / Mandiri)', 2500, this)" class="payment-item item-card rounded-xl p-3.5 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">🏦</span>
+                <div>
+                  <p class="text-sm font-bold text-white">Transfer Bank</p>
+                  <p class="text-[11px] text-slate-400">BCA, SeaBank, Jago</p>
+                </div>
+              </div>
+              <span class="text-xs font-bold text-emerald-400">Admin 2.500 Diluar BCA</span>
+            </div>
+
+            <div onclick="selectPayment('DANA / GoPay / OVO', 1500, this)" class="payment-item item-card rounded-xl p-3.5 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">💸</span>
+                <div>
+                  <p class="text-sm font-bold text-white">E-Wallet Langsung</p>
+                  <p class="text-[11px] text-slate-400">Kirim langsung ke nomor DANA/GoPay</p>
+                </div>
+              </div>
+              <span class="text-xs font-semibold text-slate-400">+Rp 1.500</span>
+            </div>
+
+            <div onclick="selectPayment('Cash / Tunai', 0, this)" class="payment-item item-card rounded-xl p-3.5 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">💵</span>
+                <div>
+                  <p class="text-sm font-bold text-white">Tunai</p>
+                  <p class="text-[11px] text-slate-400">Bayar tunai di Rumah</p>
+                </div>
+              </div>
+              <span class="text-xs font-semibold text-slate-400">Gratis Admin</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Checkout Summary (4 cols) -->
+      <div class="lg:col-span-4 lg:sticky lg:top-24 space-y-5">
+        <div class="glass-card rounded-2xl p-5 sm:p-6 border-sky-500/30">
+          <h3 class="text-base font-bold text-white pb-3 border-b border-slate-800 flex items-center justify-between">
+            <span>Ringkasan Pesanan</span>
+            <span class="text-xs font-semibold text-sky-400">Piann Storee</span>
+          </h3>
+
+          <div class="space-y-3 py-4 text-sm border-b border-slate-800">
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Layanan</span>
+              <span id="sum-provider" class="font-semibold text-white text-right">Mobile Legends</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Item</span>
+              <span id="sum-item" class="font-semibold text-sky-400 text-right">Belum dipilih</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Tujuan</span>
+              <span id="sum-target" class="font-mono text-xs font-semibold text-slate-200 text-right">-</span>
+            </div>
+            <div class="flex justify-between gap-2">
+              <span class="text-slate-400">Pembayaran</span>
+              <span id="sum-payment" class="font-semibold text-white text-right text-xs">QRIS Instan</span>
+            </div>
+          </div>
+
+          <!-- Promo Input -->
+          <div class="py-4 border-b border-slate-800">
+            <label class="block text-xs font-semibold text-slate-400 mb-1.5">Kode Promo (Opsional)</label>
+            <div class="flex gap-2">
+              <input type="text" id="promo-input" placeholder="Contoh: MAKINHEMAT" class="w-full px-3 py-2 rounded-xl bg-slate-900/90 border border-slate-700 text-xs text-white uppercase focus:outline-none focus:border-sky-500" />
+              <button onclick="checkPromo()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-sky-400 border border-slate-700 shrink-0">
+                Terapkan
+              </button>
+            </div>
+            <p id="promo-msg" class="text-[11px] mt-1.5 hidden"></p>
+          </div>
+
+          <!-- Price Breakdown -->
+          <div class="py-4 space-y-2 text-sm">
+            <div class="flex justify-between text-slate-400">
+              <span>Harga Produk</span>
+              <span id="sum-price">Rp 0</span>
+            </div>
+            <div class="flex justify-between text-slate-400">
+              <span>Biaya Admin</span>
+              <span id="sum-admin">Rp 0</span>
+            </div>
+            <div id="discount-row" class="hidden flex justify-between text-emerald-400">
+              <span>Diskon Promo</span>
+              <span id="sum-discount">-Rp 0</span>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex justify-between items-center">
+              <span class="font-bold text-white">Total Bayar</span>
+              <span id="sum-total" class="text-xl font-extrabold text-sky-400">Rp 0</span>
+            </div>
+          </div>
+
+          <!-- WhatsApp Number Customer -->
+          <div class="mb-4">
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Nomor WhatsApp Pembeli (Untuk Bukti)</label>
+            <input type="tel" id="buyer-wa" placeholder="08xxxxxxxxxx" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900/90 border border-slate-700 text-sm text-white focus:outline-none focus:border-sky-500" />
+          </div>
+
+          <button onclick="processOrder()" class="w-full py-3.5 rounded-xl btn-primary text-white font-extrabold text-sm transition flex items-center justify-center gap-2">
+            <span>🚀</span> Beli & Bayar Sekarang
+          </button>
+          <p class="text-[11px] text-slate-400 text-center mt-2.5">
+            Dengan memesan, Anda menyetujui syarat & ketentuan Piann Storee.
+          </p>
+        </div>
+
+        <!-- Riwayat Terakhir Mini -->
+        <div id="cek-transaksi" class="glass-card rounded-2xl p-4">
+          <div class="flex items-center justify-between mb-2.5">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400">Transaksi Terbaru</h4>
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          </div>
+          <div id="recent-orders-list" class="space-y-2 text-xs">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+    <h2 class="text-xl sm:text-2xl font-extrabold text-white text-center mb-6">Pertanyaan Umum (FAQ)</h2>
+    <div class="space-y-3">
+      <details class="glass-card rounded-xl p-4 group">
+        <summary class="font-bold text-sm text-white cursor-pointer flex justify-between items-center">
+          <span>Berapa lama proses top up di Piann Storee?</span>
+          <span class="text-sky-400 group-open:rotate-180 transition">▼</span>
+        </summary>
+        <p class="mt-2.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+          Seluruh layanan pulsa, paket data, token PLN, dan top up game diproses secara instan dalam waktu 1 hingga 3 detik setelah pembayaran terkonfirmasi.
+        </p>
+      </details>
+      <details class="glass-card rounded-xl p-4 group">
+        <summary class="font-bold text-sm text-white cursor-pointer flex justify-between items-center">
+          <span>Bagaimana jika Token PLN atau pesanan belum masuk?</span>
+          <span class="text-sky-400 group-open:rotate-180 transition">▼</span>
+        </summary>
+        <p class="mt-2.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+          Anda dapat mengeklik tombol "Cek Order" di bagian atas menggunakan Nomor Invoice atau langsung menghubungi Admin WhatsApp Piann Storee dengan menyertakan bukti transfer.
+        </p>
+      </details>
+      <details class="glass-card rounded-xl p-4 group">
+        <summary class="font-bold text-sm text-white cursor-pointer flex justify-between items-center">
+          <span>Apakah pembayaran tagihan bulanan (PPOB) mendapatkan struk resmi?</span>
+          <span class="text-sky-400 group-open:rotate-180 transition">▼</span>
+        </summary>
+        <p class="mt-2.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+          Ya! Setiap pembayaran tagihan PLN Pascabayar, BPJS, PDAM, dan WiFi IndiHome akan mendapatkan Nomor Referensi (SN) resmi yang sah.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 bg-[#040811] py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <!-- Logo SVG Footer -->
+        <div class="w-8 h-8 flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 120 120" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M44 36V27C44 18.1634 51.1634 11 60 11C68.8366 11 76 18.1634 76 27V36" stroke="#38BDF8" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M31 36H89L97 104H40L64 81C75 76 80 66 78 56C76 46 67 42 54 42H37L23 104L31 36Z" fill="#2563EB"/>
+            <path d="M41 48H55C63 48 68 52 68 58C68 64 62 68 53 68H47L36 86L41 48Z" fill="#38BDF8"/>
+          </svg>
+        </div>
+        <span class="font-extrabold text-lg"><span class="text-white">Piann</span> <span class="text-sky-400">Storee</span></span>
+      </div>
+      <p class="text-xs text-slate-400 text-center">
+        © 2026 Piann Storee — Pusat Top Up Game, Pulsa, Kuota, Token PLN & Pembayaran Tagihan Terpercaya.
+      </p>
+      <div class="flex gap-4 text-xs font-semibold text-slate-400">
+        <a href="#order-section" class="hover:text-sky-400">Layanan</a>
+        <a href="#promo" class="hover:text-sky-400">Promo</a>
+        <a href="#faq" class="hover:text-sky-400">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Checkout / Invoice -->
+  <div id="invoice-modal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-2xl max-w-md w-full p-6 border-sky-500/40 shadow-2xl relative">
+      <button onclick="closeModal('invoice-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg">✕</button>
+      <div class="text-center mb-4">
+        <div class="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl mx-auto mb-2">✓</div>
+        <h3 class="text-lg font-extrabold text-white">Invoice Berhasil Dibuat!</h3>
+        <p class="text-xs text-slate-400">Silakan selesaikan pembayaran & konfirmasi ke WhatsApp Piann Storee</p>
+      </div>
+
+      <div class="bg-slate-950/80 rounded-xl p-4 space-y-2 text-xs border border-slate-800 mb-4">
+        <div class="flex justify-between">
+          <span class="text-slate-400">No. Invoice</span>
+          <span id="inv-code" class="font-mono font-bold text-sky-400">PS-882910</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Produk</span>
+          <span id="inv-product" class="font-semibold text-white text-right">-</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Tujuan</span>
+          <span id="inv-target" class="font-mono text-white text-right">-</span>
+        </div>
+        <div class="flex justify-between">
+          <span class="text-slate-400">Metode Bayar</span>
+          <span id="inv-payment" class="text-white text-right">-</span>
+        </div>
+        <div class="flex justify-between pt-2 border-t border-slate-800">
+          <span class="font-bold text-slate-300">Total Transfer</span>
+          <span id="inv-total" class="font-extrabold text-base text-emerald-400">Rp 0</span>
+        </div>
+      </div>
+
+      <!-- Box Instruksi Pembayaran Dinamis -->
+      <div id="payment-instruction-box" class="bg-slate-900/90 border border-slate-700 rounded-xl p-3.5 text-center mb-4">
+      </div>
+
+      <a id="wa-checkout-btn" href="#" target="_blank" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 transition">
+        <span>💬</span> Konfirmasi Pembayaran via WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- Modal Cek Order -->
+  <div id="track-modal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-2xl max-w-md w-full p-6 border-slate-700 relative">
+      <button onclick="closeModal('track-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg">✕</button>
+      <h3 class="text-lg font-extrabold text-white mb-1">Lacak Status Transaksi</h3>
+      <p class="text-xs text-slate-400 mb-4">Masukkan nomor invoice (contoh: PS-882910) untuk mengecek status pesanan Anda.</p>
+      <div class="flex gap-2 mb-4">
+        <input type="text" id="track-input" placeholder="Masukkan No. Invoice..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white uppercase focus:outline-none focus:border-sky-500" />
+        <button onclick="searchOrder()" class="px-4 py-2.5 rounded-xl btn-primary text-white font-bold text-sm shrink-0">Cek</button>
+      </div>
+      <div id="track-result" class="hidden bg-slate-950/90 rounded-xl p-4 border border-slate-800 text-xs space-y-1.5"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
