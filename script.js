@@ -674,6 +674,15 @@ function processOrder() {
       `;
     }
   }
+kirimNotifOrderOtomatis({
+  invCode,
+  providerFull,
+  itemName: selectedNominal.name,
+  targetFull,
+  paymentName: selectedPaymentName,
+  totalText: formatRupiah(totalPay),
+  buyerWa
+});
 
   if ($("invoice-modal")) $("invoice-modal").classList.remove("hidden");
 }
@@ -801,66 +810,105 @@ document.addEventListener("DOMContentLoaded", () => {
   startCountdown();
 });
 
-async function testBayarSukses() {
-  const teksModal = document.body.innerText || "";
-  const orderId = (teksModal.match(/PS-\d+/) || ["PS-TEST01"])[0];
-  const lines = teksModal.split("\n").map(s => s.trim()).filter(Boolean);
+function formatNomorWA(raw) {
+  const num = String(raw || "").replace(/\D/g, "");
+  if (!num) return "";
+  return num.startsWith("0") ? "62" + num.slice(1) : num;
+}
 
-  const getValueAfter = (label) => {
-    const idx = lines.findIndex(line => line.toLowerCase() === label.toLowerCase());
-    return (idx !== -1 && lines[idx + 1]) ? lines[idx + 1] : "-";
-  };
+async function kirimNotifOrderOtomatis(order) {
+  const waBuyer = formatNomorWA(order.buyerWa);
+  if (!waBuyer) return;
 
-  const produk = getValueAfter("Produk");
-  const tujuan = getValueAfter("Tujuan");
-  const metode = getValueAfter("Metode Bayar");
-  const total = getValueAfter("Total Transfer");
-
-  // Ambil nomor HP pembeli yang diinput
-  const inputTarget = document.querySelector("#targetInput, input[type='tel'], input[placeholder*='08'], input[placeholder*='Nomor']");
-  const nomorDariInput = inputTarget ? inputTarget.value.replace(/\D/g, "") : "";
-  const nomorDariTeks = (tujuan.replace(/\D/g, "").match(/08\d{7,12}/) || teksModal.match(/08\d{8,12}/) || [""])[0];
-  const rawNomor = nomorDariInput || nomorDariTeks;
-
-  if (!rawNomor || rawNomor.length < 9) {
-    alert("Nomor HP tujuan tidak valid!");
-    return;
-  }
-
-  const nomorWA = rawNomor.startsWith("0") ? "62" + rawNomor.slice(1) : rawNomor;
-
-  const pesanStruk =
-`*[TESTING] STRUK TRANSAKSI PIANN STOREE*
+  // 1. Kirim Invoice Menunggu Pembayaran ke Buyer
+  const pesanBuyer =
+`*INVOICE PESANAN - PIANN STOREE*
 ================================
-*No. Invoice:* ${orderId}
-*Produk:* ${produk}
-*Tujuan:* ${rawNomor}
-*Metode Bayar:* ${metode}
-*Total Transfer:* ${total}
+*No. Invoice:* ${order.invCode}
+*Produk:* ${order.providerFull} - ${order.itemName}
+*Tujuan:* ${order.targetFull}
+*Metode Bayar:* ${order.paymentName}
+*Total Tagihan:* ${order.totalText}
+*Status:* MENUNGGU PEMBAYARAN ⏳
+================================
+Silakan selesaikan pembayaran sesuai metode di atas. Struk lunas akan dikirim otomatis setelah pembayaran diverifikasi Admin.`;
+
+  fetch("/.netlify/functions/kirim-struk", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ target: waBuyer, message: pesanBuyer })
+  }).catch(console.error);
+
+  // 2. Buat link rahasia untuk Admin konfirmasi lunas
+  const payload = btoa(encodeURIComponent(JSON.stringify({
+    inv: order.invCode,
+    prd: `${order.providerFull} - ${order.itemName}`,
+    tjn: order.targetFull,
+    mtd: order.paymentName,
+    tot: order.totalText,
+    wa: waBuyer
+  })));
+  const linkKonfirmasi = `${window.location.origin}/?konfirmasi=${payload}`;
+
+  const pesanAdmin =
+`🔔 *ORDER BARU MASUK - PIANN STOREE*
+• Invoice: ${order.invCode}
+• Produk: ${order.providerFull} - ${order.itemName}
+• Tujuan: ${order.targetFull}
+• Bayar: ${order.paymentName} (${order.totalText})
+• WA Buyer: ${order.buyerWa}
+
+✅ *Jika mutasi sudah masuk, klik link di bawah untuk kirim STRUK LUNAS otomatis ke buyer:*
+${linkKonfirmasi}`;
+
+  fetch("/.netlify/functions/kirim-struk", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ target: SELLER_WHATSAPP, message: pesanAdmin })
+  }).catch(console.error);
+}
+
+// Handler otomatis saat Admin membuka link konfirmasi dari WhatsApp
+document.addEventListener("DOMContentLoaded", async () => {
+  const params = new URLSearchParams(window.location.search);
+  const encoded = params.get("konfirmasi");
+  if (!encoded) return;
+
+  try {
+    const data = JSON.parse(decodeURIComponent(atob(encoded)));
+    const pin = prompt(`Konfirmasi LUNAS untuk Invoice ${data.inv} (${data.tot})?\nMasukkan PIN Admin:`);
+    if (!pin) return;
+
+    const pesanLunas =
+`*STRUK TRANSAKSI - PIANN STOREE*
+================================
+*No. Invoice:* ${data.inv}
+*Produk:* ${data.prd}
+*Tujuan:* ${data.tjn}
+*Metode Bayar:* ${data.mtd}
+*Total Transfer:* ${data.tot}
 *Status:* PEMBAYARAN BERHASIL ✅
 ================================
 Terima kasih telah bertransaksi di Piann Storee!`;
 
-  try {
-    const response = await fetch("/.netlify/functions/kirim-struk", {
+    const res = await fetch("/.netlify/functions/kirim-struk", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        target: nomorWA,
-        message: pesanStruk
+        target: data.wa,
+        message: pesanLunas,
+        adminPin: pin
       })
     });
 
-    const hasil = await response.json();
+    const hasil = await res.json();
     if (hasil.status) {
-      alert(`Berhasil! Struk otomatis langsung terkirim ke WA ${rawNomor}`);
+      alert(`Sukses! Struk LUNAS (${data.inv}) sudah terkirim otomatis ke WA buyer.`);
+      window.history.replaceState({}, document.title, "/");
     } else {
-      alert("Gagal kirim WA: " + (hasil.reason || "Cek pengaturan token di Netlify"));
+      alert("Gagal: " + (hasil.reason || "PIN salah atau gagal kirim WA."));
     }
-  } catch (error) {
-    alert("Gagal menghubungi server Netlify Functions.");
-    console.error(error);
+  } catch (e) {
+    alert("Link konfirmasi tidak valid.");
   }
-}
-
-window.testBayarSukses = testBayarSukses;
+});
