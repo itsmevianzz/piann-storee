@@ -104,43 +104,148 @@ const catalogData = {
     ]
   },
 
-  pulsa: {
-    step1: "Pilih Layanan Seluler",
+    pulsa: {
+    step1: "Pilih Operator Seluler",
     step2: "Masukkan Nomor HP Tujuan",
     step3: "Pilih Nominal Pulsa / Paket Data",
-    hint: "*Nomor HP akan otomatis mendeteksi operator (Telkomsel, Indosat, XL, Axis, Tri, Smartfren).",
+    hint: "*Nomor HP akan otomatis mendeteksi operator, atau pilih langsung di atas.",
     providers: [
       {
-        id: "pulsa_reg",
-        name: "Pulsa Reguler",
-        icon: "📞",
-        tag: "All Operator",
+        id: "telkomsel",
+        name: "Telkomsel",
+        icon: "📱",
+        tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 081234567890", detectOperator: true }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 081234567890" }
         ],
         items: [
-          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7000 },
-          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 11800 },
-          { name: "Pulsa Rp 20.000", bonus: "Masa Aktif +30 Hari", price: 22700 },
-          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 26200 },
+          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
+          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
+          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
           { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 100.000", bonus: "Masa Aktif +60 Hari", price: 111500 }
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
         ]
       },
       {
-        id: "kuota_data",
-        name: "Paket Data Internet",
-        icon: "🌐",
-        tag: "Kuota Utama",
+        id: "indosat",
+        name: "Indosat",
+        icon: "📱",
+        tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 085712345678", detectOperator: true }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 085712345678" }
         ],
         items: [
-          { name: "Kuota Harian 3GB / 3 Hari", bonus: "Full 24 Jam", price: 12000 },
-          { name: "Kuota Mingguan 7GB / 7 Hari", bonus: "Full 24 Jam", price: 23000 },
-          { name: "Kuota Bulanan 15GB / 30 Hari", bonus: "All Jaringan", price: 45000 },
-          { name: "Kuota Bulanan 30GB / 30 Hari", bonus: "All Jaringan", price: 75000 },
-          { name: "Kuota Jumbo 65GB / 30 Hari", bonus: "Prioritas 5G", price: 115000 }
+          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
+          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
+          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+        ]
+      },
+      {
+        id: "xl",
+        name: "XL",
+        icon: "📱",
+        tag: "Pulsa & Data",
+        inputs: [
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 081712345678" }
+        ],
+        items: [
+          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
+          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
+          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 100.000", bonus: "Masa Aktif +60 Hari", price: 101500 },
+          { name: "Flex Mini 3GB / 1 Hari", bonus: "Kuota 24 Jam", price: 9000 },
+          { name: "Flex Mini 10GB / 1 Hari", bonus: "Kuota 24 Jam", price: 35000 },
+          { name: "Flex Mini 10GB / 3 Hari", bonus: "Kuota 24 Jam", price: 35000 },
+          { name: "Flex Mini 20GB / 3 Hari", bonus: "Kuota 24 Jam", price: 35000 },
+          { name: "Flex max 28GB / 28 Hari", bonus: "Kuota 24 Jam", price: 68500 },
+          { name: "Flex Max 36GB / 28 Hari", bonus: "Kuota 24 Jam", price: 00 }
+        ]
+      },
+      {
+        id: "axis",
+        name: "Axis",
+        icon: "📱",
+        tag: "Pulsa & Data",
+        inputs: [
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 083812345678" }
+        ],
+        items: [
+          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
+          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
+          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+        ]
+      },
+      {
+        id: "tri",
+        name: "Tri",
+        icon: "📱",
+        tag: "Pulsa & Data",
+        inputs: [
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 089612345678" }
+        ],
+        items: [
+          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
+          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
+          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+        ]
+      },
+      {
+        id: "smartfren",
+        name: "Smartfren",
+        icon: "📱",
+        tag: "Pulsa & Data",
+        inputs: [
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 088112345678" }
+        ],
+        items: [
+          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
+          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
+          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
+          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
+          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
         ]
       }
     ]
@@ -674,15 +779,6 @@ function processOrder() {
       `;
     }
   }
-kirimNotifOrderOtomatis({
-  invCode,
-  providerFull,
-  itemName: selectedNominal.name,
-  targetFull,
-  paymentName: selectedPaymentName,
-  totalText: formatRupiah(totalPay),
-  buyerWa
-});
 
   if ($("invoice-modal")) $("invoice-modal").classList.remove("hidden");
 }
@@ -810,105 +906,75 @@ document.addEventListener("DOMContentLoaded", () => {
   startCountdown();
 });
 
-function formatNomorWA(raw) {
-  const num = String(raw || "").replace(/\D/g, "");
-  if (!num) return "";
-  return num.startsWith("0") ? "62" + num.slice(1) : num;
-}
+async function testBayarSukses() {
+  const teksModal = document.body.innerText || "";
+  const orderId = (teksModal.match(/PS-\d+/) || ["PS-TEST01"])[0];
+  const lines = teksModal.split("\n").map(s => s.trim()).filter(Boolean);
 
-async function kirimNotifOrderOtomatis(order) {
-  const waBuyer = formatNomorWA(order.buyerWa);
-  if (!waBuyer) return;
+  const getValueAfter = (label) => {
+    const idx = lines.findIndex(line => line.toLowerCase() === label.toLowerCase());
+    return (idx !== -1 && lines[idx + 1]) ? lines[idx + 1] : "-";
+  };
 
-  // 1. Kirim Invoice Menunggu Pembayaran ke Buyer
-  const pesanBuyer =
-`*INVOICE PESANAN - PIANN STOREE*
+  const produk = getValueAfter("Produk");
+  const tujuan = getValueAfter("Tujuan");
+  const metode = getValueAfter("Metode Bayar");
+  const total = getValueAfter("Total Transfer");
+
+  // Ambil nomor HP pembeli yang diinput
+  const inputTarget = document.querySelector("#targetInput, input[type='tel'], input[placeholder*='08'], input[placeholder*='Nomor']");
+  const nomorDariInput = inputTarget ? inputTarget.value.replace(/\D/g, "") : "";
+  const nomorDariTeks = (tujuan.replace(/\D/g, "").match(/08\d{7,12}/) || teksModal.match(/08\d{8,12}/) || [""])[0];
+  const rawNomor = nomorDariInput || nomorDariTeks;
+
+  if (!rawNomor || rawNomor.length < 9) {
+    alert("Nomor HP tujuan tidak valid!");
+    return;
+  }
+
+  const nomorWA = rawNomor.startsWith("0") ? "62" + rawNomor.slice(1) : rawNomor;
+
+  const pesanStruk =
+`*[TESTING] STRUK TRANSAKSI PIANN STOREE*
 ================================
-*No. Invoice:* ${order.invCode}
-*Produk:* ${order.providerFull} - ${order.itemName}
-*Tujuan:* ${order.targetFull}
-*Metode Bayar:* ${order.paymentName}
-*Total Tagihan:* ${order.totalText}
-*Status:* MENUNGGU PEMBAYARAN ⏳
-================================
-Silakan selesaikan pembayaran sesuai metode di atas. Struk lunas akan dikirim otomatis setelah pembayaran diverifikasi Admin.`;
-
-  fetch("/.netlify/functions/kirim-struk", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ target: waBuyer, message: pesanBuyer })
-  }).catch(console.error);
-
-  // 2. Buat link rahasia untuk Admin konfirmasi lunas
-  const payload = btoa(encodeURIComponent(JSON.stringify({
-    inv: order.invCode,
-    prd: `${order.providerFull} - ${order.itemName}`,
-    tjn: order.targetFull,
-    mtd: order.paymentName,
-    tot: order.totalText,
-    wa: waBuyer
-  })));
-  const linkKonfirmasi = `${window.location.origin}/?konfirmasi=${payload}`;
-
-  const pesanAdmin =
-`🔔 *ORDER BARU MASUK - PIANN STOREE*
-• Invoice: ${order.invCode}
-• Produk: ${order.providerFull} - ${order.itemName}
-• Tujuan: ${order.targetFull}
-• Bayar: ${order.paymentName} (${order.totalText})
-• WA Buyer: ${order.buyerWa}
-
-✅ *Jika mutasi sudah masuk, klik link di bawah untuk kirim STRUK LUNAS otomatis ke buyer:*
-${linkKonfirmasi}`;
-
-  fetch("/.netlify/functions/kirim-struk", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ target: SELLER_WHATSAPP, message: pesanAdmin })
-  }).catch(console.error);
-}
-
-// Handler otomatis saat Admin membuka link konfirmasi dari WhatsApp
-document.addEventListener("DOMContentLoaded", async () => {
-  const params = new URLSearchParams(window.location.search);
-  const encoded = params.get("konfirmasi");
-  if (!encoded) return;
-
-  try {
-    const data = JSON.parse(decodeURIComponent(atob(encoded)));
-    const pin = prompt(`Konfirmasi LUNAS untuk Invoice ${data.inv} (${data.tot})?\nMasukkan PIN Admin:`);
-    if (!pin) return;
-
-    const pesanLunas =
-`*STRUK TRANSAKSI - PIANN STOREE*
-================================
-*No. Invoice:* ${data.inv}
-*Produk:* ${data.prd}
-*Tujuan:* ${data.tjn}
-*Metode Bayar:* ${data.mtd}
-*Total Transfer:* ${data.tot}
+*No. Invoice:* ${orderId}
+*Produk:* ${produk}
+*Tujuan:* ${rawNomor}
+*Metode Bayar:* ${metode}
+*Total Transfer:* ${total}
 *Status:* PEMBAYARAN BERHASIL ✅
 ================================
 Terima kasih telah bertransaksi di Piann Storee!`;
 
-    const res = await fetch("/.netlify/functions/kirim-struk", {
+  try {
+    const response = await fetch("/.netlify/functions/kirim-struk", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        target: data.wa,
-        message: pesanLunas,
-        adminPin: pin
+        target: nomorWA,
+        message: pesanStruk
       })
     });
 
-    const hasil = await res.json();
+    const hasil = await response.json();
     if (hasil.status) {
-      alert(`Sukses! Struk LUNAS (${data.inv}) sudah terkirim otomatis ke WA buyer.`);
-      window.history.replaceState({}, document.title, "/");
+      alert(`Berhasil! Struk otomatis langsung terkirim ke WA ${rawNomor}`);
     } else {
-      alert("Gagal: " + (hasil.reason || "PIN salah atau gagal kirim WA."));
+      alert("Gagal kirim WA: " + (hasil.reason || "Cek pengaturan token di Netlify"));
     }
-  } catch (e) {
-    alert("Link konfirmasi tidak valid.");
+  } catch (error) {
+    alert("Gagal menghubungi server Netlify Functions.");
+    console.error(error);
+  }
+}
+
+window.testBayarSukses = testBayarSukses;
+
+window.addEventListener("load", function () {
+  const preloader = document.getElementById("piann-preloader");
+  if (preloader) {
+    setTimeout(() => {
+      preloader.classList.add("selesai");
+    }, 600);
   }
 });
