@@ -3,14 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Piann Store — Top Up Game, Pulsa, Paket Data, PLN & PPOB Termurah</title>
+  <title>Piann Store — Top Up Game, Pulsa, Paket Data, PLN & PPOB</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body class="antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- Preloader Piann Store (Hanya bagian ini saja) -->
+  <div id="piann-preloader">
+    <div class="brand-title">PIANN <span>STORE</span></div>
+    <div class="loading-bar-bg">
+      <div class="loading-bar-fill"></div>
+    </div>
+    <div class="loading-text">Memuat layanan top up...</div>
+  </div>
 
   <!-- Navbar -->
   <header class="sticky top-0 z-50 glass-card border-b border-slate-800/80">
@@ -456,6 +465,9 @@
       <a id="wa-checkout-btn" href="#" target="_blank" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 transition">
         <span>💬</span> Konfirmasi Pembayaran via WhatsApp
       </a>
+      <button type="button" onclick="testBayarSukses()" class="w-full mt-3 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm">
+  [TEST] Simulasi Bayar Selesai & Kirim WA
+</button>
     </div>
   </div>
 
