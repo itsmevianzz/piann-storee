@@ -7,27 +7,24 @@ const SELLER_WHATSAPP = "6289669443640"; // Format 628xxx (tanpa + atau spasi)
 const PAYMENT_ACCOUNTS = {
   qrisImage: "qris-pian.jpg", // Nama file foto QRIS di dalam folder proyek
   qrisNmid: "ID102026PIANNSTOREE",
-    banks: [
+  banks: [
     { name: "BCA", number: "7381090471", holder: "A/N Oktavian" },
     { name: "SeaBank", number: "901319041825", holder: "A/N Oktavian" },
     { name: "Bank Jago", number: "107064589596", holder: "A/N Oktavian" }
   ],
-
   ewallet: {
     title: "DANA / OVO",
-    number: "089669443640", // Ganti No. DANA/GoPay asli Anda
+    number: "089669443640",
     holder: "A/N Oktavian"
   },
-  
   retail: {
-  title: "Cash / Tunai (Bayar di Rumah)",
-  number: "Siapkan Uang Pas",
-  holder: "Klik tombol konfirmasi WA di bawah lalu bayar tunai langsung"
-}
-
+    title: "Cash / Tunai (Bayar di Rumah)",
+    number: "Siapkan Uang Pas",
+    holder: "Klik tombol konfirmasi WA di bawah lalu bayar tunai langsung"
+  }
 };
 
-// Database Produk & Harga
+// Database Produk & Harga (Modal Bisa Topup + Untung Rp 3.000)
 const catalogData = {
   game: {
     step1: "Pilih Game Favorit",
@@ -45,12 +42,33 @@ const catalogData = {
           { id: "target2", label: "Zone ID (Server)", placeholder: "Contoh: 2541" }
         ],
         items: [
-          { name: "Weekly Diamond Pass", bonus : "7 Day", price: 32000 },
-          { name: "74 Diamonds", bonus : "Total 74", price: 22800 },
-          { name: "150 Diamonds", bonus : "135 + 15 Bonus ", price: 45900 },
-          { name: "257 Diamonds", bonus : "Total 257", price: 76000 },
-          { name: "355 Diamonds", bonus : "Total 355", price: 103000 },
-          { name: "963 Diamonds", bonus : "Total 963", price: 276000 }
+          { name: "5 Diamonds", bonus: "Proses Instan", price: 4995 },
+          { name: "12 Diamonds", bonus: "11 + 1 Bonus", price: 7192 },
+          { name: "14 Diamonds", bonus: "Proses Instan", price: 8280 },
+          { name: "19 Diamonds", bonus: "Proses Instan", price: 9565 },
+          { name: "28 Diamonds", bonus: "Proses Instan", price: 12865 },
+          { name: "30 Diamonds", bonus: "Proses Instan", price: 13565 },
+          { name: "36 Diamonds", bonus: "Proses Instan", price: 16865 },
+          { name: "44 Diamonds", bonus: "Proses Instan", price: 17865 },
+          { name: "59 Diamonds", bonus: "Proses Instan", price: 22365 },
+          { name: "74 Diamonds", bonus: "Proses Instan", price: 25465 },
+          { name: "86 Diamonds", bonus: "Proses Instan", price: 30365 },
+          { name: "100 Diamonds", bonus: "Proses Instan", price: 32595 },
+          { name: "112 Diamonds", bonus: "Proses Instan", price: 38465 },
+          { name: "140 Diamonds", bonus: "Proses Instan", price: 45265 },
+          { name: "150 Diamonds", bonus: "135 + 15 Bonus", price: 48365 },
+          { name: "170 Diamonds", bonus: "Proses Instan", price: 52865 },
+          { name: "185 Diamonds", bonus: "Proses Instan", price: 57365 },
+          { name: "222 Diamonds", bonus: "Proses Instan", price: 68365 },
+          { name: "240 Diamonds", bonus: "Proses Instan", price: 72365 },
+          { name: "257 Diamonds", bonus: "Proses Instan", price: 77465 },
+          { name: "284 Diamonds", bonus: "Proses Instan", price: 86365 },
+          { name: "296 Diamonds", bonus: "Proses Instan", price: 88465 },
+          { name: "355 Diamonds", bonus: "Proses Instan", price: 105595 },
+          { name: "370 Diamonds", bonus: "Proses Instan", price: 111930 },
+          { name: "408 Diamonds", bonus: "Proses Instan", price: 121595 },
+          { name: "429 Diamonds", bonus: "Proses Instan", price: 128595 },
+          { name: "514 Diamonds", bonus: "Proses Instan", price: 153365 }
         ]
       },
       {
@@ -62,12 +80,46 @@ const catalogData = {
           { id: "target1", label: "Player ID Free Fire", placeholder: "Contoh: 239481920" }
         ],
         items: [
-          { name: "70 Diamonds", bonus: "Proses 1 Menit", price: 10500 },
-          { name: "140 Diamonds", bonus: "Proses 1 Menit", price: 19500 },
-          { name: "355 Diamonds", bonus: "Proses 1 Menit", price: 47800 },
-          { name: "720 Diamonds", bonus: "Proses 1 Menit", price: 92000 },
-          { name: "Membership Mingguan", bonus: "450 Diamond", price: 31500 },
-          { name: "Membership Bulanan", bonus: "2600 Diamond", price: 87000 }
+          { name: "5 Diamonds", bonus: "Proses 1 Menit", price: 4135 },
+          { name: "10 Diamonds", bonus: "Proses 1 Menit", price: 4924 },
+          { name: "12 Diamonds", bonus: "Proses 1 Menit", price: 5395 },
+          { name: "15 Diamonds", bonus: "Proses 1 Menit", price: 5930 },
+          { name: "20 Diamonds", bonus: "Proses 1 Menit", price: 6978 },
+          { name: "25 Diamonds", bonus: "Proses 1 Menit", price: 7780 },
+          { name: "30 Diamonds", bonus: "Proses 1 Menit", price: 8832 },
+          { name: "40 Diamonds", bonus: "Proses 1 Menit", price: 9885 },
+          { name: "50 Diamonds", bonus: "Proses 1 Menit", price: 9930 },
+          { name: "55 Diamonds", bonus: "Proses 1 Menit", price: 10775 },
+          { name: "60 Diamonds", bonus: "Proses 1 Menit", price: 11378 },
+          { name: "70 Diamonds", bonus: "Proses 1 Menit", price: 11765 },
+          { name: "75 Diamonds", bonus: "Proses 1 Menit", price: 13275 },
+          { name: "80 Diamonds", bonus: "Proses 1 Menit", price: 13595 },
+          { name: "90 Diamonds", bonus: "Proses 1 Menit", price: 15265 },
+          { name: "100 Diamonds", bonus: "Proses 1 Menit", price: 15965 },
+          { name: "120 Diamonds", bonus: "Proses 1 Menit", price: 18906 },
+          { name: "140 Diamonds", bonus: "Proses 1 Menit", price: 20295 },
+          { name: "150 Diamonds", bonus: "Proses 1 Menit", price: 21979 },
+          { name: "160 Diamonds", bonus: "Proses 1 Menit", price: 23930 },
+          { name: "190 Diamonds", bonus: "Proses 1 Menit", price: 27365 },
+          { name: "200 Diamonds", bonus: "Proses 1 Menit", price: 28380 },
+          { name: "210 Diamonds", bonus: "Proses 1 Menit", price: 28865 },
+          { name: "250 Diamonds", bonus: "Proses 1 Menit", price: 34930 },
+          { name: "280 Diamonds", bonus: "Proses 1 Menit", price: 38275 },
+          { name: "355 Diamonds", bonus: "Proses 1 Menit", price: 45265 },
+          { name: "375 Diamonds", bonus: "Proses 1 Menit", price: 49930 },
+          { name: "400 Diamonds", bonus: "Proses 1 Menit", price: 53565 },
+          { name: "405 Diamonds", bonus: "Proses 1 Menit", price: 53965 },
+          { name: "425 Diamonds", bonus: "Proses 1 Menit", price: 56265 },
+          { name: "475 Diamonds", bonus: "Proses 1 Menit", price: 61365 },
+          { name: "500 Diamonds", bonus: "Proses 1 Menit", price: 64865 },
+          { name: "545 Diamonds", bonus: "Proses 1 Menit", price: 71365 },
+          { name: "565 Diamonds", bonus: "Proses 1 Menit", price: 72965 },
+          { name: "600 Diamonds", bonus: "Proses 1 Menit", price: 77365 },
+          { name: "635 Diamonds", bonus: "Proses 1 Menit", price: 82565 },
+          { name: "720 Diamonds", bonus: "Proses 1 Menit", price: 87595 },
+          { name: "770 Diamonds", bonus: "Proses 1 Menit", price: 97365 },
+          { name: "790 Diamonds", bonus: "Proses 1 Menit", price: 99565 },
+          { name: "860 Diamonds", bonus: "Proses 1 Menit", price: 113865 }
         ]
       },
       {
@@ -79,10 +131,18 @@ const catalogData = {
           { id: "target1", label: "Character ID", placeholder: "Contoh: 5129384756" }
         ],
         items: [
-          { name: "60 UC", bonus: "Region Indo", price: 19500 },
-          { name: "325 UC", bonus: "300 + 25 UC", price: 85500 },
-          { name: "660 UC", bonus: "600 + 60 UC", price: 168000 },
-          { name: "1800 UC", bonus: "1500 + 300 UC", price: 419000 }
+          { name: "60 UC", bonus: "Region Indo", price: 20275 },
+          { name: "120 UC", bonus: "Region Indo", price: 37275 },
+          { name: "180 UC", bonus: "Region Indo", price: 53595 },
+          { name: "240 UC", bonus: "Region Indo", price: 70565 },
+          { name: "325 UC", bonus: "300 + 25 UC Indo", price: 87865 },
+          { name: "385 UC", bonus: "360 + 25 UC Indo", price: 104465 },
+          { name: "505 UC", bonus: "480 + 25 UC Indo", price: 139365 },
+          { name: "565 UC", bonus: "540 + 25 UC Indo", price: 155255 },
+          { name: "660 UC", bonus: "600 + 60 UC Indo", price: 172073 },
+          { name: "720 UC", bonus: "660 + 60 UC Indo", price: 189465 },
+          { name: "1800 UC", bonus: "1500 + 300 UC Indo", price: 422365 },
+          { name: "3120 UC", bonus: "2700 + 420 UC Indo", price: 755465 }
         ]
       },
       {
@@ -104,7 +164,7 @@ const catalogData = {
     ]
   },
 
-    pulsa: {
+  pulsa: {
     step1: "Pilih Operator Seluler",
     step2: "Masukkan Nomor HP Tujuan",
     step3: "Pilih Nominal Pulsa / Paket Data",
@@ -116,21 +176,38 @@ const catalogData = {
         icon: "📱",
         tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 081234567890" }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 081234567890", detectOperator: true }
         ],
         items: [
-          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
-          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
-          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+          { name: "Pulsa Telkomsel 2.000", bonus: "Pulsa Reguler", price: 6445 },
+          { name: "Pulsa Telkomsel 3.000", bonus: "Pulsa Reguler", price: 7445 },
+          { name: "Pulsa Telkomsel 4.000", bonus: "Pulsa Reguler", price: 7995 },
+          { name: "Pulsa Telkomsel 5.000", bonus: "Pulsa Reguler", price: 8445 },
+          { name: "Pulsa Telkomsel 10.000", bonus: "Pulsa Reguler", price: 13345 },
+          { name: "Pulsa Telkomsel 12.000", bonus: "Pulsa Reguler", price: 15990 },
+          { name: "Pulsa Telkomsel 15.000", bonus: "Pulsa Reguler", price: 17935 },
+          { name: "Pulsa Telkomsel 20.000", bonus: "Pulsa Reguler", price: 22995 },
+          { name: "Pulsa Telkomsel 25.000", bonus: "Pulsa Reguler", price: 27795 },
+          { name: "Pulsa Telkomsel 30.000", bonus: "Pulsa Reguler", price: 32645 },
+          { name: "Pulsa Telkomsel 35.000", bonus: "Pulsa Reguler", price: 37930 },
+          { name: "Pulsa Telkomsel 40.000", bonus: "Pulsa Reguler", price: 42345 },
+          { name: "Pulsa Telkomsel 45.000", bonus: "Pulsa Reguler", price: 47665 },
+          { name: "Pulsa Telkomsel 50.000", bonus: "Pulsa Reguler", price: 52435 },
+          { name: "Pulsa Telkomsel 55.000", bonus: "Pulsa Reguler", price: 57445 },
+          { name: "Pulsa Telkomsel 60.000", bonus: "Pulsa Reguler", price: 62335 },
+          { name: "Pulsa Telkomsel 65.000", bonus: "Pulsa Reguler", price: 67295 },
+          { name: "Pulsa Telkomsel 70.000", bonus: "Pulsa Reguler", price: 72195 },
+          { name: "Pulsa Telkomsel 75.000", bonus: "Pulsa Reguler", price: 76295 },
+          { name: "Pulsa Telkomsel 80.000", bonus: "Pulsa Reguler", price: 81995 },
+          { name: "Pulsa Telkomsel 85.000", bonus: "Pulsa Reguler", price: 86995 },
+          { name: "Pulsa Telkomsel 90.000", bonus: "Pulsa Reguler", price: 91965 },
+          { name: "Pulsa Telkomsel 95.000", bonus: "Pulsa Reguler", price: 96765 },
+          { name: "Pulsa Telkomsel 100.000", bonus: "Pulsa Reguler", price: 100595 },
+          { name: "Pulsa Telkomsel 105.000", bonus: "Pulsa Reguler", price: 108385 },
+          { name: "Pulsa Telkomsel 110.000", bonus: "Pulsa Reguler", price: 113200 },
+          { name: "Pulsa Telkomsel 115.000", bonus: "Pulsa Reguler", price: 118095 },
+          { name: "Pulsa Telkomsel 120.000", bonus: "Pulsa Reguler", price: 122965 },
+          { name: "Pulsa Telkomsel 125.000", bonus: "Pulsa Reguler", price: 127860 }
         ]
       },
       {
@@ -139,21 +216,48 @@ const catalogData = {
         icon: "📱",
         tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 085712345678" }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 085712345678", detectOperator: true }
         ],
         items: [
-          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
-          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
-          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+          { name: "Pulsa Indosat 5.000", bonus: "Pulsa Reguler", price: 9795 },
+          { name: "Pulsa Indosat 10.000", bonus: "Pulsa Reguler", price: 14695 },
+          { name: "Pulsa Indosat 12.000", bonus: "Pulsa Reguler", price: 15995 },
+          { name: "Pulsa Indosat 15.000", bonus: "Pulsa Reguler", price: 18830 },
+          { name: "Pulsa Indosat 20.000", bonus: "Pulsa Reguler", price: 23730 },
+          { name: "Pulsa Indosat 25.000", bonus: "Pulsa Reguler", price: 28380 },
+          { name: "Pulsa Indosat 30.000", bonus: "Pulsa Reguler", price: 33485 },
+          { name: "Pulsa Indosat 35.000", bonus: "Pulsa Reguler", price: 38745 },
+          { name: "Pulsa Indosat 40.000", bonus: "Pulsa Reguler", price: 42785 },
+          { name: "Pulsa Indosat 45.000", bonus: "Pulsa Reguler", price: 48095 },
+          { name: "Pulsa Indosat 50.000", bonus: "Pulsa Reguler", price: 51995 },
+          { name: "Pulsa Indosat 55.000", bonus: "Pulsa Reguler", price: 57923 },
+          { name: "Pulsa Indosat 60.000", bonus: "Pulsa Reguler", price: 61680 },
+          { name: "Pulsa Indosat 65.000", bonus: "Pulsa Reguler", price: 67763 },
+          { name: "Pulsa Indosat 70.000", bonus: "Pulsa Reguler", price: 71365 },
+          { name: "Pulsa Indosat 80.000", bonus: "Pulsa Reguler", price: 80995 },
+          { name: "Pulsa Indosat 85.000", bonus: "Pulsa Reguler", price: 87595 },
+          { name: "Pulsa Indosat 90.000", bonus: "Pulsa Reguler", price: 92365 },
+          { name: "Pulsa Indosat 100.000", bonus: "Pulsa Reguler", price: 98965 },
+          { name: "Pulsa Indosat 105.000", bonus: "Pulsa Reguler", price: 107930 },
+          { name: "Freedom Mini 2GB / 1 Hari", bonus: "Paket Data", price: 11925 },
+          { name: "Freedom Mini 5GB / 1 Hari", bonus: "Paket Data", price: 11995 },
+          { name: "Freedom Mini 7GB / 1 Hari", bonus: "Paket Data", price: 12275 },
+          { name: "Freedom Mini 5GB / 2 Hari", bonus: "Paket Data", price: 15995 },
+          { name: "Freedom Mini 9GB / 2 Hari", bonus: "Paket Data", price: 16595 },
+          { name: "Freedom Mini 3GB / 3 Hari", bonus: "Paket Data", price: 17365 },
+          { name: "Freedom Mini 4GB / 3 Hari", bonus: "Paket Data", price: 17595 },
+          { name: "Freedom Mini 10GB / 3 Hari", bonus: "Paket Data", price: 18965 },
+          { name: "Freedom Mini 2,5GB / 5 Hari", bonus: "Paket Data", price: 18765 },
+          { name: "Freedom Mini 6GB / 5 Hari", bonus: "Paket Data", price: 19595 },
+          { name: "Freedom Mini 8GB / 5 Hari", bonus: "Paket Data", price: 21595 },
+          { name: "Freedom Mini 10GB / 5 Hari", bonus: "Paket Data", price: 23565 },
+          { name: "Freedom Spesial 30GB / 30 Hari", bonus: "1GB / Hari", price: 56765 },
+          { name: "Freedom Spesial 60GB / 30 Hari", bonus: "2GB / Hari", price: 91765 },
+          { name: "Freedom Spesial 90GB / 30 Hari", bonus: "3GB / Hari", price: 132930 },
+          { name: "Indosat SATSPAM+ 20GB / 3 Hari", bonus: "Paket Data", price: 22995 },
+          { name: "Indosat SATSPAM+ 30GB / 5 Hari", bonus: "Paket Data", price: 36930 },
+          { name: "Indosat SATSPAM+ 75GB / 7 Hari", bonus: "Paket Data", price: 49865 },
+          { name: "Indosat SATSPAM+ 150GB / 28 Hari", bonus: "Paket Data", price: 138930 }
         ]
       },
       {
@@ -162,21 +266,66 @@ const catalogData = {
         icon: "📱",
         tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 081712345678" }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 081712345678", detectOperator: true }
         ],
         items: [
-          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
-          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
-          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 100.000", bonus: "Masa Aktif +60 Hari", price: 101500 },
-          { name: "Flex Mini 3GB / 1 Hari", bonus: "Kuota 24 Jam", price: 9000 },
-          { name: "Flex Mini 10GB / 1 Hari", bonus: "Kuota 24 Jam", price: 35000 },
-          { name: "Flex Mini 10GB / 3 Hari", bonus: "Kuota 24 Jam", price: 35000 },
-          { name: "Flex Mini 20GB / 3 Hari", bonus: "Kuota 24 Jam", price: 35000 },
-          { name: "Flex max 28GB / 28 Hari", bonus: "Kuota 24 Jam", price: 68500 },
-          { name: "Flex Max 36GB / 28 Hari", bonus: "Kuota 24 Jam", price: 00 }
+          { name: "Pulsa XL 5.000", bonus: "Pulsa Reguler", price: 9045 },
+          { name: "Pulsa XL 10.000", bonus: "Pulsa Reguler", price: 14045 },
+          { name: "Pulsa XL 15.000", bonus: "Pulsa Reguler", price: 18165 },
+          { name: "Pulsa XL 25.000", bonus: "Pulsa Reguler", price: 28195 },
+          { name: "Pulsa XL 30.000", bonus: "Pulsa Reguler", price: 33195 },
+          { name: "Pulsa XL 40.000", bonus: "Pulsa Reguler", price: 43195 },
+          { name: "Pulsa XL 50.000", bonus: "Pulsa Reguler", price: 53195 },
+          { name: "Pulsa XL 60.000", bonus: "Pulsa Reguler", price: 63210 },
+          { name: "Pulsa XL 70.000", bonus: "Pulsa Reguler", price: 73210 },
+          { name: "Pulsa XL 80.000", bonus: "Pulsa Reguler", price: 83230 },
+          { name: "Pulsa XL 90.000", bonus: "Pulsa Reguler", price: 93230 },
+          { name: "Pulsa XL 100.000", bonus: "Pulsa Reguler", price: 102945 },
+          { name: "Pulsa XL 150.000", bonus: "Pulsa Reguler", price: 153295 },
+          { name: "Pulsa XL 200.000", bonus: "Pulsa Reguler", price: 202995 },
+          { name: "Pulsa XL 300.000", bonus: "Pulsa Reguler", price: 302895 },
+          { name: "Flex Mini 3GB / 1 Hari", bonus: "Kuota 24 Jam", price: 10965 },
+          { name: "Flex Mini 10GB / 1 Hari", bonus: "Kuota 24 Jam", price: 13295 },
+          { name: "Flex Mini 12GB / 1 Hari", bonus: "Kuota 24 Jam", price: 13465 },
+          { name: "Flex Mini 6GB / 2 Hari", bonus: "Kuota 24 Jam", price: 14280 },
+          { name: "Flex Mini 12GB / 2 Hari", bonus: "Kuota 24 Jam", price: 16930 },
+          { name: "Flex Mini 4GB / 3 Hari", bonus: "Kuota 24 Jam", price: 15995 },
+          { name: "Flex Mini 6GB / 3 Hari", bonus: "Kuota 24 Jam", price: 16595 },
+          { name: "Flex Mini 10GB / 3 Hari", bonus: "Kuota 24 Jam", price: 17865 },
+          { name: "Flex Mini 20GB / 3 Hari", bonus: "Kuota 24 Jam", price: 23795 },
+          { name: "Flex Mini 30GB / 3 Hari", bonus: "Kuota 24 Jam", price: 27965 },
+          { name: "Flex Mini 4GB / 5 Hari", bonus: "Kuota 24 Jam", price: 18355 },
+          { name: "Flex Mini 7GB / 5 Hari", bonus: "Kuota 24 Jam", price: 18465 },
+          { name: "Flex Mini 8GB / 5 Hari", bonus: "Kuota 24 Jam", price: 21930 },
+          { name: "Flex Mini 10GB / 5 Hari", bonus: "Kuota 24 Jam", price: 21965 },
+          { name: "Flex Mini 60GB / 5 Hari", bonus: "Kuota 24 Jam", price: 39865 },
+          { name: "Flex Mini 4GB / 7 Hari", bonus: "Kuota 24 Jam", price: 20195 },
+          { name: "Flex Mini 6GB / 7 Hari", bonus: "Kuota 24 Jam", price: 21930 },
+          { name: "Flex Mini 10GB / 7 Hari", bonus: "Kuota 24 Jam", price: 26995 },
+          { name: "Flex Mini 20GB / 7 Hari", bonus: "Kuota 24 Jam", price: 32365 },
+          { name: "Flex Mini 40GB / 7 Hari", bonus: "Kuota 24 Jam", price: 41565 },
+          { name: "Flex Mini 75GB / 7 Hari", bonus: "Kuota 24 Jam", price: 51565 },
+          { name: "Flex Mini 7GB / 10 Hari", bonus: "Kuota 24 Jam", price: 24365 },
+          { name: "Flex Mini 9GB / 10 Hari", bonus: "Kuota 24 Jam", price: 30365 },
+          { name: "Flex Mini 125GB / 10 Hari", bonus: "Kuota 24 Jam", price: 74795 },
+          { name: "Flex Mini 3GB / 14 Hari", bonus: "Kuota 24 Jam", price: 22565 },
+          { name: "Flex Mini 6GB / 14 Hari", bonus: "Kuota 24 Jam", price: 27365 },
+          { name: "Flex Mini 8GB / 14 Hari", bonus: "Kuota 24 Jam", price: 31275 },
+          { name: "Flex Mini 15GB / 14 Hari", bonus: "Kuota 24 Jam", price: 40365 },
+          { name: "Flex Mini 27GB / 14 Hari", bonus: "Kuota 24 Jam", price: 49765 },
+          { name: "Flex Mini 60GB / 14 Hari", bonus: "Kuota 24 Jam", price: 74595 },
+          { name: "Flex Mini 150GB / 14 Hari", bonus: "Kuota 24 Jam", price: 98865 },
+          { name: "XL Data Blue 5GB / 2 Hari", bonus: "Paket Data", price: 15265 },
+          { name: "Xtra Combo Flex S / 28 Hari", bonus: "Kuota Utama", price: 35495 },
+          { name: "Xtra Combo Flex S+ / 28 Hari", bonus: "Kuota Utama", price: 39450 },
+          { name: "FlexMAX 7GB / 28 Hari", bonus: "Kuota 24 Jam", price: 37275 },
+          { name: "FlexMAX 10GB / 28 Hari", bonus: "Kuota 24 Jam", price: 44580 },
+          { name: "FlexMAX 15GB / 28 Hari", bonus: "Kuota 24 Jam", price: 49965 },
+          { name: "FlexMAX 22GB / 28 Hari", bonus: "Kuota 24 Jam", price: 59965 },
+          { name: "FlexMAX 28GB / 28 Hari", bonus: "Kuota 24 Jam", price: 69930 },
+          { name: "FlexMAX 36GB / 28 Hari", bonus: "Kuota 24 Jam", price: 78930 },
+          { name: "FlexMAX 46GB / 28 Hari", bonus: "Kuota 24 Jam", price: 87765 },
+          { name: "XL Data Akrab S", bonus: "Paket Akrab", price: 64865 }
         ]
       },
       {
@@ -185,21 +334,33 @@ const catalogData = {
         icon: "📱",
         tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 083812345678" }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 083812345678", detectOperator: true }
         ],
         items: [
-          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
-          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
-          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+          { name: "Pulsa Axis 5.000", bonus: "Pulsa Reguler", price: 9045 },
+          { name: "Pulsa Axis 10.000", bonus: "Pulsa Reguler", price: 14045 },
+          { name: "Pulsa Axis 15.000", bonus: "Pulsa Reguler", price: 18165 },
+          { name: "Pulsa Axis 25.000", bonus: "Pulsa Reguler", price: 28195 },
+          { name: "Pulsa Axis 30.000", bonus: "Pulsa Reguler", price: 33195 },
+          { name: "Pulsa Axis 40.000", bonus: "Pulsa Reguler", price: 43195 },
+          { name: "Pulsa Axis 50.000", bonus: "Pulsa Reguler", price: 53195 },
+          { name: "Pulsa Axis 60.000", bonus: "Pulsa Reguler", price: 63210 },
+          { name: "Pulsa Axis 70.000", bonus: "Pulsa Reguler", price: 73230 },
+          { name: "Pulsa Axis 80.000", bonus: "Pulsa Reguler", price: 83230 },
+          { name: "Pulsa Axis 90.000", bonus: "Pulsa Reguler", price: 93230 },
+          { name: "Pulsa Axis 100.000", bonus: "Pulsa Reguler", price: 102995 },
+          { name: "AXIS AIGO Bronet 5GB / 28 Hari", bonus: "Kuota 24 Jam", price: 34825 },
+          { name: "AXIS AIGO Bronet 6GB / 28 Hari", bonus: "Kuota 24 Jam", price: 37595 },
+          { name: "AXIS AIGO Bronet 8GB / 28 Hari", bonus: "Kuota 24 Jam", price: 41995 },
+          { name: "AXIS AIGO Bronet 10GB / 28 Hari", bonus: "Kuota 24 Jam", price: 45275 },
+          { name: "AXIS AIGO Bronet 14GB / 28 Hari", bonus: "Kuota 24 Jam", price: 49795 },
+          { name: "AXIS AIGO Bronet 20GB / 28 Hari", bonus: "Kuota 24 Jam", price: 54565 },
+          { name: "AXIS AIGO Bronet 35GB / 28 Hari", bonus: "Kuota 24 Jam", price: 83105 },
+          { name: "AXIS Bronet (5G) 30GB / 3 Hari", bonus: "Kuota 24 Jam", price: 29275 },
+          { name: "AXIS Bronet (5G) 23GB / 7 Hari", bonus: "Kuota 24 Jam", price: 39275 },
+          { name: "AXIS Bronet (5G) 50GB / 5 Hari", bonus: "Kuota 24 Jam", price: 44930 },
+          { name: "AXIS Bronet (5G) 65GB / 28 Hari", bonus: "Kuota 24 Jam", price: 107365 },
+          { name: "AXIS Bronet (5G) 150GB / 28 Hari", bonus: "Kuota 24 Jam", price: 154930 }
         ]
       },
       {
@@ -208,21 +369,27 @@ const catalogData = {
         icon: "📱",
         tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 089612345678" }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 089612345678", detectOperator: true }
         ],
         items: [
-          { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
-          { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
-          { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+          { name: "Pulsa Three 5.000", bonus: "Pulsa Reguler", price: 8335 },
+          { name: "Pulsa Three 10.000", bonus: "Pulsa Reguler", price: 13365 },
+          { name: "Pulsa Three 12.000", bonus: "Pulsa Reguler", price: 16535 },
+          { name: "Pulsa Three 15.000", bonus: "Pulsa Reguler", price: 17845 },
+          { name: "Pulsa Three 20.000", bonus: "Pulsa Reguler", price: 22895 },
+          { name: "Pulsa Three 25.000", bonus: "Pulsa Reguler", price: 27845 },
+          { name: "Pulsa Three 30.000", bonus: "Pulsa Reguler", price: 32445 },
+          { name: "Pulsa Three 35.000", bonus: "Pulsa Reguler", price: 37595 },
+          { name: "Pulsa Three 40.000", bonus: "Pulsa Reguler", price: 42395 },
+          { name: "Pulsa Three 50.000", bonus: "Pulsa Reguler", price: 52595 },
+          { name: "Pulsa Three 60.000", bonus: "Pulsa Reguler", price: 61695 },
+          { name: "Pulsa Three 70.000", bonus: "Pulsa Reguler", price: 71365 },
+          { name: "Pulsa Three 75.000", bonus: "Pulsa Reguler", price: 76365 },
+          { name: "Pulsa Three 80.000", bonus: "Pulsa Reguler", price: 81365 },
+          { name: "Pulsa Three 90.000", bonus: "Pulsa Reguler", price: 91304 },
+          { name: "Pulsa Three 100.000", bonus: "Pulsa Reguler", price: 98595 },
+          { name: "Pulsa Three 125.000", bonus: "Pulsa Reguler", price: 121965 },
+          { name: "Pulsa Three 150.000", bonus: "Pulsa Reguler", price: 145673 }
         ]
       },
       {
@@ -231,21 +398,13 @@ const catalogData = {
         icon: "📱",
         tag: "Pulsa & Data",
         inputs: [
-          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 088112345678" }
+          { id: "target1", label: "Nomor Handphone", placeholder: "Contoh: 088112345678", detectOperator: true }
         ],
         items: [
           { name: "Pulsa Rp 5.000", bonus: "Masa Aktif +7 Hari", price: 7500 },
           { name: "Pulsa Rp 10.000", bonus: "Masa Aktif +15 Hari", price: 12500 },
           { name: "Pulsa Rp 25.000", bonus: "Masa Aktif +30 Hari", price: 27500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 },
-          { name: "Xtra Combo Flex 4GB / 30 Hari", bonus: "Kuota Utama", price: 16500 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 },
-          { name: "Xtra Combo Flex 12GB / 30 Hari", bonus: "Kuota Utama", price: 35000 }
+          { name: "Pulsa Rp 50.000", bonus: "Masa Aktif +45 Hari", price: 52500 }
         ]
       }
     ]
@@ -303,10 +462,42 @@ const catalogData = {
         tag: "Populer",
         inputs: [{ id: "target1", label: "Nomor HP Terdaftar DANA", placeholder: "08xxxxxxxxxx" }],
         items: [
-          { name: "Saldo DANA Rp 20.000", bonus: "Masuk Instan", price: 21200 },
-          { name: "Saldo DANA Rp 50.000", bonus: "Masuk Instan", price: 51200 },
-          { name: "Saldo DANA Rp 100.000", bonus: "Masuk Instan", price: 101200 },
-          { name: "Saldo DANA Rp 250.000", bonus: "Masuk Instan", price: 251500 }
+          { name: "Saldo DANA Rp 5.000", bonus: "Masuk Instan", price: 8465 },
+          { name: "Saldo DANA Rp 6.000", bonus: "Masuk Instan", price: 9465 },
+          { name: "Saldo DANA Rp 10.000", bonus: "Masuk Instan", price: 13465 },
+          { name: "Saldo DANA Rp 11.000", bonus: "Masuk Instan", price: 14465 },
+          { name: "Saldo DANA Rp 12.000", bonus: "Masuk Instan", price: 15465 },
+          { name: "Saldo DANA Rp 13.000", bonus: "Masuk Instan", price: 16465 },
+          { name: "Saldo DANA Rp 14.000", bonus: "Masuk Instan", price: 17465 },
+          { name: "Saldo DANA Rp 15.000", bonus: "Masuk Instan", price: 18465 },
+          { name: "Saldo DANA Rp 16.000", bonus: "Masuk Instan", price: 19465 },
+          { name: "Saldo DANA Rp 17.000", bonus: "Masuk Instan", price: 20465 },
+          { name: "Saldo DANA Rp 18.000", bonus: "Masuk Instan", price: 21465 },
+          { name: "Saldo DANA Rp 19.000", bonus: "Masuk Instan", price: 22465 },
+          { name: "Saldo DANA Rp 20.000", bonus: "Masuk Instan", price: 23465 },
+          { name: "Saldo DANA Rp 22.000", bonus: "Masuk Instan", price: 25465 },
+          { name: "Saldo DANA Rp 25.000", bonus: "Masuk Instan", price: 28465 },
+          { name: "Saldo DANA Rp 30.000", bonus: "Masuk Instan", price: 33465 },
+          { name: "Saldo DANA Rp 35.000", bonus: "Masuk Instan", price: 38465 },
+          { name: "Saldo DANA Rp 40.000", bonus: "Masuk Instan", price: 43465 },
+          { name: "Saldo DANA Rp 42.000", bonus: "Masuk Instan", price: 45465 },
+          { name: "Saldo DANA Rp 45.000", bonus: "Masuk Instan", price: 48465 },
+          { name: "Saldo DANA Rp 50.000", bonus: "Masuk Instan", price: 53465 },
+          { name: "Saldo DANA Rp 55.000", bonus: "Masuk Instan", price: 58465 },
+          { name: "Saldo DANA Rp 60.000", bonus: "Masuk Instan", price: 63465 },
+          { name: "Saldo DANA Rp 65.000", bonus: "Masuk Instan", price: 68465 },
+          { name: "Saldo DANA Rp 70.000", bonus: "Masuk Instan", price: 73465 },
+          { name: "Saldo DANA Rp 75.000", bonus: "Masuk Instan", price: 78465 },
+          { name: "Saldo DANA Rp 80.000", bonus: "Masuk Instan", price: 83465 },
+          { name: "Saldo DANA Rp 85.000", bonus: "Masuk Instan", price: 88465 },
+          { name: "Saldo DANA Rp 90.000", bonus: "Masuk Instan", price: 93465 },
+          { name: "Saldo DANA Rp 95.000", bonus: "Masuk Instan", price: 98465 },
+          { name: "Saldo DANA Rp 100.000", bonus: "Masuk Instan", price: 103465 },
+          { name: "Saldo DANA Rp 105.000", bonus: "Masuk Instan", price: 108465 },
+          { name: "Saldo DANA Rp 110.000", bonus: "Masuk Instan", price: 114240 },
+          { name: "Saldo DANA Rp 115.000", bonus: "Masuk Instan", price: 118465 },
+          { name: "Saldo DANA Rp 120.000", bonus: "Masuk Instan", price: 123465 },
+          { name: "Saldo DANA Rp 125.000", bonus: "Masuk Instan", price: 128465 }
         ]
       },
       {
@@ -316,9 +507,28 @@ const catalogData = {
         tag: "Instan",
         inputs: [{ id: "target1", label: "Nomor HP Terdaftar GoPay", placeholder: "08xxxxxxxxxx" }],
         items: [
-          { name: "Saldo GoPay Rp 20.000", bonus: "Masuk Instan", price: 21500 },
-          { name: "Saldo GoPay Rp 50.000", bonus: "Masuk Instan", price: 51500 },
-          { name: "Saldo GoPay Rp 100.000", bonus: "Masuk Instan", price: 101500 }
+          { name: "Saldo GoPay Rp 10.000", bonus: "Masuk Instan", price: 14015 },
+          { name: "Saldo GoPay Rp 15.000", bonus: "Masuk Instan", price: 19015 },
+          { name: "Saldo GoPay Rp 20.000", bonus: "Masuk Instan", price: 24015 },
+          { name: "Saldo GoPay Rp 25.000", bonus: "Masuk Instan", price: 29015 },
+          { name: "Saldo GoPay Rp 30.000", bonus: "Masuk Instan", price: 34015 },
+          { name: "Saldo GoPay Rp 35.000", bonus: "Masuk Instan", price: 39015 },
+          { name: "Saldo GoPay Rp 40.000", bonus: "Masuk Instan", price: 44015 },
+          { name: "Saldo GoPay Rp 45.000", bonus: "Masuk Instan", price: 49015 },
+          { name: "Saldo GoPay Rp 50.000", bonus: "Masuk Instan", price: 54015 },
+          { name: "Saldo GoPay Rp 55.000", bonus: "Masuk Instan", price: 59015 },
+          { name: "Saldo GoPay Rp 60.000", bonus: "Masuk Instan", price: 64015 },
+          { name: "Saldo GoPay Rp 65.000", bonus: "Masuk Instan", price: 69015 },
+          { name: "Saldo GoPay Rp 70.000", bonus: "Masuk Instan", price: 74015 },
+          { name: "Saldo GoPay Rp 75.000", bonus: "Masuk Instan", price: 79015 },
+          { name: "Saldo GoPay Rp 80.000", bonus: "Masuk Instan", price: 84015 },
+          { name: "Saldo GoPay Rp 85.000", bonus: "Masuk Instan", price: 89015 },
+          { name: "Saldo GoPay Rp 90.000", bonus: "Masuk Instan", price: 94015 },
+          { name: "Saldo GoPay Rp 95.000", bonus: "Masuk Instan", price: 99015 },
+          { name: "Saldo GoPay Rp 100.000", bonus: "Masuk Instan", price: 104015 },
+          { name: "Saldo GoPay Rp 150.000", bonus: "Masuk Instan", price: 154095 },
+          { name: "Saldo GoPay Rp 200.000", bonus: "Masuk Instan", price: 204095 },
+          { name: "Saldo GoPay Rp 250.000", bonus: "Masuk Instan", price: 254095 }
         ]
       },
       {
@@ -328,9 +538,30 @@ const catalogData = {
         tag: "Cepat",
         inputs: [{ id: "target1", label: "Nomor HP ShopeePay", placeholder: "08xxxxxxxxxx" }],
         items: [
-          { name: "Saldo ShopeePay Rp 25.000", bonus: "Masuk Instan", price: 26200 },
-          { name: "Saldo ShopeePay Rp 50.000", bonus: "Masuk Instan", price: 51200 },
-          { name: "Saldo ShopeePay Rp 100.000", bonus: "Masuk Instan", price: 101200 }
+          { name: "Saldo ShopeePay Rp 5.000", bonus: "Masuk Sesuai Nominal", price: 8395 },
+          { name: "Saldo ShopeePay Rp 10.000", bonus: "Masuk Sesuai Nominal", price: 13495 },
+          { name: "Saldo ShopeePay Rp 15.000", bonus: "Masuk Sesuai Nominal", price: 18495 },
+          { name: "Saldo ShopeePay Rp 20.000", bonus: "Masuk Sesuai Nominal", price: 23495 },
+          { name: "Saldo ShopeePay Rp 25.000", bonus: "Masuk Sesuai Nominal", price: 28495 },
+          { name: "Saldo ShopeePay Rp 30.000", bonus: "Masuk Sesuai Nominal", price: 33495 },
+          { name: "Saldo ShopeePay Rp 35.000", bonus: "Masuk Sesuai Nominal", price: 38495 },
+          { name: "Saldo ShopeePay Rp 40.000", bonus: "Masuk Sesuai Nominal", price: 43495 },
+          { name: "Saldo ShopeePay Rp 45.000", bonus: "Masuk Sesuai Nominal", price: 48495 },
+          { name: "Saldo ShopeePay Rp 50.000", bonus: "Masuk Sesuai Nominal", price: 53495 },
+          { name: "Saldo ShopeePay Rp 55.000", bonus: "Masuk Sesuai Nominal", price: 58495 },
+          { name: "Saldo ShopeePay Rp 60.000", bonus: "Masuk Sesuai Nominal", price: 63495 },
+          { name: "Saldo ShopeePay Rp 65.000", bonus: "Masuk Sesuai Nominal", price: 68495 },
+          { name: "Saldo ShopeePay Rp 70.000", bonus: "Masuk Sesuai Nominal", price: 73495 },
+          { name: "Saldo ShopeePay Rp 75.000", bonus: "Masuk Sesuai Nominal", price: 78495 },
+          { name: "Saldo ShopeePay Rp 80.000", bonus: "Masuk Sesuai Nominal", price: 83495 },
+          { name: "Saldo ShopeePay Rp 85.000", bonus: "Masuk Sesuai Nominal", price: 88495 },
+          { name: "Saldo ShopeePay Rp 90.000", bonus: "Masuk Sesuai Nominal", price: 93495 },
+          { name: "Saldo ShopeePay Rp 95.000", bonus: "Masuk Sesuai Nominal", price: 98495 },
+          { name: "Saldo ShopeePay Rp 100.000", bonus: "Masuk Sesuai Nominal", price: 103495 },
+          { name: "Saldo ShopeePay Rp 125.000", bonus: "Masuk Sesuai Nominal", price: 128595 },
+          { name: "Saldo ShopeePay Rp 150.000", bonus: "Masuk Sesuai Nominal", price: 153595 },
+          { name: "Saldo ShopeePay Rp 200.000", bonus: "Masuk Sesuai Nominal", price: 203595 },
+          { name: "Saldo ShopeePay Rp 250.000", bonus: "Masuk Sesuai Nominal", price: 253595 }
         ]
       },
       {
@@ -340,9 +571,28 @@ const catalogData = {
         tag: "Cepat",
         inputs: [{ id: "target1", label: "Nomor HP OVO", placeholder: "08xxxxxxxxxx" }],
         items: [
-          { name: "Saldo OVO Rp 25.000", bonus: "Masuk Instan", price: 26500 },
-          { name: "Saldo OVO Rp 50.000", bonus: "Masuk Instan", price: 51500 },
-          { name: "Saldo OVO Rp 100.000", bonus: "Masuk Instan", price: 101500 }
+          { name: "Saldo OVO Rp 10.000", bonus: "Masuk Sesuai Nominal", price: 13795 },
+          { name: "Saldo OVO Rp 15.000", bonus: "Masuk Sesuai Nominal", price: 18795 },
+          { name: "Saldo OVO Rp 20.000", bonus: "Masuk Sesuai Nominal", price: 23795 },
+          { name: "Saldo OVO Rp 25.000", bonus: "Masuk Sesuai Nominal", price: 28930 },
+          { name: "Saldo OVO Rp 30.000", bonus: "Masuk Sesuai Nominal", price: 33930 },
+          { name: "Saldo OVO Rp 35.000", bonus: "Masuk Sesuai Nominal", price: 38930 },
+          { name: "Saldo OVO Rp 40.000", bonus: "Masuk Sesuai Nominal", price: 43930 },
+          { name: "Saldo OVO Rp 45.000", bonus: "Masuk Sesuai Nominal", price: 48930 },
+          { name: "Saldo OVO Rp 50.000", bonus: "Masuk Sesuai Nominal", price: 53930 },
+          { name: "Saldo OVO Rp 55.000", bonus: "Masuk Sesuai Nominal", price: 58930 },
+          { name: "Saldo OVO Rp 60.000", bonus: "Masuk Sesuai Nominal", price: 63930 },
+          { name: "Saldo OVO Rp 65.000", bonus: "Masuk Sesuai Nominal", price: 68930 },
+          { name: "Saldo OVO Rp 70.000", bonus: "Masuk Sesuai Nominal", price: 73930 },
+          { name: "Saldo OVO Rp 75.000", bonus: "Masuk Sesuai Nominal", price: 78930 },
+          { name: "Saldo OVO Rp 80.000", bonus: "Masuk Sesuai Nominal", price: 83930 },
+          { name: "Saldo OVO Rp 85.000", bonus: "Masuk Sesuai Nominal", price: 88930 },
+          { name: "Saldo OVO Rp 90.000", bonus: "Masuk Sesuai Nominal", price: 93930 },
+          { name: "Saldo OVO Rp 95.000", bonus: "Masuk Sesuai Nominal", price: 98930 },
+          { name: "Saldo OVO Rp 100.000", bonus: "Masuk Sesuai Nominal", price: 103930 },
+          { name: "Saldo OVO Rp 125.000", bonus: "Masuk Sesuai Nominal", price: 128930 },
+          { name: "Saldo OVO Rp 150.000", bonus: "Masuk Sesuai Nominal", price: 153930 },
+          { name: "Saldo OVO Rp 200.000", bonus: "Masuk Sesuai Nominal", price: 203930 }
         ]
       }
     ]
@@ -705,7 +955,7 @@ function processOrder() {
   if ($("inv-payment")) $("inv-payment").textContent = selectedPaymentName;
   if ($("inv-total")) $("inv-total").textContent = formatRupiah(totalPay);
 
-      const discText = promoDiscount > 0 ? `\n* Diskon Promo: -${formatRupiah(promoDiscount)}` : "";
+  const discText = promoDiscount > 0 ? `\n* Diskon Promo: -${formatRupiah(promoDiscount)}` : "";
   const adminText = paymentAdminFee > 0 ? `\n* Biaya Admin: ${formatRupiah(paymentAdminFee)}` : "";
 
   const waText =
@@ -719,7 +969,6 @@ function processOrder() {
     `* Total Transfer: ${formatRupiah(totalPay)}\n` +
     `* No. WA Pembeli: ${buyerWa}\n\n` +
     `Catatan: Pembayaran lunas (tidak menerima hutang/kasbon). Bukti transfer saya lampirkan di bawah ini. Mohon segera diproses ya Min, terima kasih!`;
-
 
   const waUrl = `https://wa.me/${SELLER_WHATSAPP}?text=${encodeURIComponent(waText)}`;
   if ($("wa-checkout-btn")) $("wa-checkout-btn").href = waUrl;
@@ -743,7 +992,7 @@ function processOrder() {
         <p class="text-[11px] text-slate-400 mt-1.5">NMID: ${PAYMENT_ACCOUNTS.qrisNmid}</p>
         <p class="text-[11px] text-amber-400 mt-1">Transfer tepat sebesar <b>${formatRupiah(totalPay)}</b></p>
       `;
-        } else if (selectedPaymentName.includes("Bank")) {
+    } else if (selectedPaymentName.includes("Bank")) {
       payBox.innerHTML = `
         <p class="text-xs font-bold text-sky-400 mb-2">PILIH REKENING TUJUAN TRANSFER</p>
         <div class="space-y-2 text-left">
@@ -762,7 +1011,6 @@ function processOrder() {
         </div>
       `;
     } else if (selectedPaymentName.includes("E-Wallet")) {
-
       payBox.innerHTML = `
         <p class="text-xs font-bold text-sky-400 mb-1">${PAYMENT_ACCOUNTS.ewallet.title}</p>
         <p class="text-lg font-mono font-extrabold text-white my-1">${PAYMENT_ACCOUNTS.ewallet.number}</p>
@@ -840,7 +1088,6 @@ function startCountdown() {
   const countdownEl = $("countdown");
   if (!countdownEl) return;
 
-  // Target 1 minggu dari hari ini (19 Desember 2026)
   const targetPromo = new Date("December 20, 2026 23:59:59").getTime();
 
   function updateTimer() {
@@ -869,7 +1116,6 @@ function startCountdown() {
   setInterval(updateTimer, 1000);
 }
 
-
 window.switchCategory = switchCategory;
 window.selectProviderById = selectProviderById;
 window.handleTargetInput = handleTargetInput;
@@ -882,6 +1128,7 @@ window.openTrackModal = openTrackModal;
 window.closeModal = closeModal;
 window.searchOrder = searchOrder;
 window.copyAccountNumber = copyAccountNumber;
+
 // Efek Liquid Ripple pada semua elemen yang bisa diklik
 document.addEventListener("pointerdown", function (e) {
   const target = e.target.closest("button, a, .item-card, .cat-tab, details summary");
@@ -921,7 +1168,6 @@ async function testBayarSukses() {
   const metode = getValueAfter("Metode Bayar");
   const total = getValueAfter("Total Transfer");
 
-  // Ambil nomor HP pembeli yang diinput
   const inputTarget = document.querySelector("#targetInput, input[type='tel'], input[placeholder*='08'], input[placeholder*='Nomor']");
   const nomorDariInput = inputTarget ? inputTarget.value.replace(/\D/g, "") : "";
   const nomorDariTeks = (tujuan.replace(/\D/g, "").match(/08\d{7,12}/) || teksModal.match(/08\d{8,12}/) || [""])[0];
